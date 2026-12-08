@@ -408,3 +408,21 @@ body{background:var(--bg)}
   .contact-actions .btn{justify-content:center}
 }
 @media(prefers-reduced-motion:reduce){.hero-bg-word{animation:none}}
+
+/* ===================================
+   AJUSTES PARA CELULAR E TABLET
+=================================== */
+@media(max-width:980px){
+  /* menu abre colado no cabeçalho, mesmo quando ele encolhe ao rolar */
+  .desktop-nav.open{top:100%}
+  /* prints dos projetos aparecem inteiros, sem cortar as laterais */
+  .project-art.screenshot-art{height:auto;aspect-ratio:16/10}
+  #barber-main{object-fit:contain}
+}
+@media(max-width:800px){
+  /* etiqueta "Node.js + PostgreSQL" não cobre mais o cartão de código */
+  .hero-visual .mini-two{right:auto;bottom:auto;left:0;top:4%}
+}
+@media(hover:none){
+  .screenshot-art:hover img,.mini-project:hover .mini-shot img{transform:none}
+}
